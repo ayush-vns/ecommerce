@@ -54,7 +54,6 @@
                             <!-- End Single Widget -->
                         </div>
                         <!-- <div class="col-lg-3 col-md-6 col-12">
-                            
                             <div class="single-footer our-app">
                                 <h3>Our Mobile App</h3>
                                 <ul class="app-btn">
